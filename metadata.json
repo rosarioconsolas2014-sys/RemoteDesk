@@ -1,0 +1,6 @@
+{
+  "name": "RemoteDesk",
+  "description": "Plataforma profesional de escritorio remoto, transferencia de archivos, soporte técnico y administración centralizada en tiempo real.",
+  "requestFramePermissions": ["display-capture", "clipboard-read", "clipboard-write"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

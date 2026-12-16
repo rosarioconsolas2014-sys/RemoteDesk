@@ -1,0 +1,35 @@
+{
+  "name": "remotedesk-agent",
+  "version": "1.0.0",
+  "description": "RemoteDesk Native Desktop Client & Windows Control Agent",
+  "main": "electron-main.cjs",
+  "type": "module",
+  "scripts": {
+    "agent": "node agent.js",
+    "desktop": "electron .",
+    "build:win": "electron-builder --win nsis portable"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.remotedesk.desktop",
+    "productName": "RemoteDesk",
+    "win": {
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}

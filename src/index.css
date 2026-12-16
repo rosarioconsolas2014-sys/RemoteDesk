@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --rd-accent: #2563eb;
+  --rd-accent-hover: #1d4ed8;
+  --rd-accent-soft: rgba(37, 99, 235, 0.1);
+  --rd-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --rd-font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --rd-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--rd-font-body);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--rd-font-display);
+}
+
+.font-mono, code, pre {
+  font-family: var(--rd-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
